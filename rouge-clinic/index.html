@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rouge Clinics | Website preview concept</title><meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F7F6;--ink:#12302B;--accent:#1F8A70;--soft:#DCEFE8;--muted:#5B6B70;--wrap:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:17px;line-height:1.6}
+html[lang="ar"] body{font-family:"IBM Plex Sans Arabic",Manrope,system-ui,sans-serif;line-height:1.85}
+a{color:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.notice{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+header{background:#fff;border-bottom:1px solid #e3e7e8;position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:66px}
+.brand{font-weight:800;font-size:20px;text-decoration:none;line-height:1.2}.brand small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+nav{display:flex;gap:22px;margin-inline-start:auto}nav a{text-decoration:none;font-size:15px;color:var(--muted)}nav a:hover{color:var(--ink)}
+.lang{background:none;border:1px solid #cfd6d8;border-radius:999px;font:inherit;font-size:14px;padding:6px 14px;cursor:pointer}
+.hero{padding:84px 0 72px}.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;background:var(--soft);color:var(--ink);font-size:14px;font-weight:600;padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.08;margin:18px 0 18px;letter-spacing:-.02em;text-wrap:balance}
+html[lang="ar"] h1{letter-spacing:0;line-height:1.3}
+.hero p{color:var(--muted);font-size:19px;max-width:52ch;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;border:2px solid var(--accent)}
+.btn.solid{background:var(--accent);color:#fff}.btn.ghost{color:var(--ink)}
+.card{background:#fff;border-radius:20px;padding:28px;box-shadow:0 10px 40px rgba(0,0,0,.06)}
+.card dl{margin:0;display:grid;gap:14px}.card dt{font-size:13px;color:var(--muted)}.card dd{margin:0;font-weight:700}
+.ltr{direction:ltr;unicode-bidi:isolate}
+section{padding:72px 0}h2{font-size:clamp(28px,3.4vw,40px);margin:0 0 10px;line-height:1.15}.lead{color:var(--muted);max-width:60ch;margin:0 0 36px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid li{background:#fff;border-radius:16px;padding:24px;border:1px solid #e6eaeb}
+.grid h3{margin:0 0 6px;font-size:19px}.grid p{margin:0;color:var(--muted);font-size:15px}
+.why{background:var(--ink);color:#fff}.why .lead{color:#c9d3d6}
+.why ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.why li{padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-radius:12px}
+.why li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-inline-end:10px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+footer{border-top:1px solid #e3e7e8;padding:26px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.float{position:fixed;bottom:20px;inset-inline-end:20px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+@media (max-width:860px){nav{display:none}.lang{margin-inline-start:auto}.hero .wrap,.contact .wrap{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.why ul{grid-template-columns:1fr}.hero{padding:48px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="notice" data-ar="نموذج تصميم مقترح لـعيادات روج. هذا ليس الموقع الرسمي.">Design preview prepared for Rouge Clinics. This is a concept, not the official website.</div>
+<header><div class="wrap">
+<a class="brand" href="#top"><span data-ar="عيادات روج">Rouge Clinics</span><small data-ar="أسنان وجلدية، الرياض">Dental and dermatology, Riyadh</small></a>
+<nav><a href="#services" data-ar="الخدمات">Services</a><a href="#why" data-ar="لماذا نحن">Why us</a><a href="#contact" data-ar="تواصل معنا">Contact</a></nav>
+<button class="lang" id="lang" type="button">العربية</button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div>
+<span class="eyebrow" data-ar="إشبيلية والياسمين، الرياض">Ishbilia and Al Yasmin, Riyadh</span>
+<h1 data-ar="ابتسامة أجمل وبشرة أنضر في مكان واحد">A brighter smile and healthier skin, in one visit</h1>
+<p data-ar="رعاية الأسنان والجلدية التجميلية مع أطباء متخصصين، في أجواء هادئة تحترم خصوصيتك.">Dental care and aesthetic dermatology with experienced specialists, in a calm and private setting.</p>
+<div class="actions"><a class="btn solid" href="tel:+966114444433" data-ar="اتصل بنا">Call us</a></div>
+</div>
+<div class="card"><dl>
+<div><dt data-ar="الموقع">Location</dt><dd data-ar="حي إشبيلية، قرب مخرج 9، الرياض">Ishbilia, near Exit 9, Riyadh</dd></div>
+<div><dt data-ar="الهاتف">Phone</dt><dd class="ltr">+966 11 444 4433</dd></div>
+<div><dt data-ar="البريد">Email</dt><dd class="ltr">info@rougeclinic.com</dd></div>
+</dl></div></div></section>
+<section id="services"><div class="wrap">
+<h2 data-ar="خدماتنا">Our treatments</h2><p class="lead" data-ar="احجز بالاتصال، وفريقنا يؤكد لك موعدك.">Book by phone, and our team will confirm your visit.</p>
+<ul class="grid"><li><h3 data-ar="تبييض الأسنان">Teeth whitening</h3><p data-ar="ابتسامة أفتح في جلسة قصيرة ومريحة.">A whiter smile in a short, comfortable session.</p></li><li><h3 data-ar="زراعة الأسنان">Dental implants</h3><p data-ar="تعويض دائم للأسنان بمظهر طبيعي.">Natural-looking, long-lasting tooth replacement.</p></li><li><h3 data-ar="إزالة الشعر بالليزر">Laser hair removal</h3><p data-ar="أجهزة حديثة لنتائج ناعمة.">Modern devices for smooth results.</p></li><li><h3 data-ar="الفيلر والبوتوكس">Fillers and Botox</h3><p data-ar="نتائج طبيعية على يد مختصين.">Subtle results from qualified specialists.</p></li><li><h3 data-ar="تنظيف البشرة">Skin cleansing</h3><p data-ar="عناية عميقة لبشرة نضرة.">Deep facial care for a fresh look.</p></li><li><h3 data-ar="شد الوجه">Face lifting</h3><p data-ar="خيارات بدون جراحة لاستعادة النضارة.">Non-surgical options to restore firmness.</p></li></ul></div></section>
+<section id="why" class="why"><div class="wrap">
+<h2 data-ar="لماذا يختارنا عملاؤنا">Why people choose us</h2><p class="lead" data-ar="خصوصية المريض وراحته أولاً.">Patient privacy and comfort come first.</p>
+<ul><li><span data-ar="الأسنان والجلدية تحت سقف واحد">Dental and skin care under one roof</span></li><li><span data-ar="فرعان في الرياض">Two branches in Riyadh</span></li><li><span data-ar="نستقبلكم يومياً من 9 صباحاً حتى 10 مساءً">Open daily, 9 AM to 10 PM</span></li><li><span data-ar="أسعار واضحة وعروض مستمرة">Clear prices and current offers</span></li></ul></div></section>
+<section id="contact" class="contact"><div class="wrap"><div>
+<h2 data-ar="تواصل معنا">Get in touch</h2><p class="lead" data-ar="اتصل بنا للحجز أو للسؤال عن العروض الحالية.">Call us to book, or ask about our current offers.</p>
+<div class="actions"><a class="btn solid" href="tel:+966114444433" data-ar="اتصل بنا">Call us</a></div></div>
+<div class="card"><dl>
+<div><dt data-ar="العنوان">Address</dt><dd data-ar="حي إشبيلية، قرب مخرج 9، الرياض">Ishbilia, near Exit 9, Riyadh</dd></div>
+<div><dt data-ar="الهاتف">Phone</dt><dd class="ltr"><a href="tel:+966114444433">+966 11 444 4433</a></dd></div>
+<div><dt data-ar="البريد">Email</dt><dd class="ltr"><a href="mailto:info@rougeclinic.com">info@rougeclinic.com</a></dd></div>
+</dl></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 <span data-ar="عيادات روج">Rouge Clinics</span></span><span data-ar="نموذج تصميم مقترح، وليس الموقع الرسمي.">Preview concept, not the official website.</span></div></footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('lang');var store=[];
+  document.querySelectorAll('[data-ar]').forEach(function(el){store.push([el,el.textContent,el.getAttribute('data-ar')]);});
+  function set(lang){var ar=lang==='ar';document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';
+    store.forEach(function(s){s[0].textContent=ar?s[2]:s[1];});btn.textContent=ar?'English':'العربية';}
+  btn.addEventListener('click',function(){set(document.documentElement.lang==='ar'?'en':'ar');});
+  if(/[?&]lang=ar\b/.test(location.search))set('ar');
+})();
+</script></body></html>
